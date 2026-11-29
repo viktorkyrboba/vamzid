@@ -534,6 +534,13 @@ nav.crumbs{opacity:1;visibility:visible;pointer-events:auto;transform:none;box-s
 .gs{aspect-ratio:3/4}
 @media (min-width:861px){.gs{aspect-ratio:4/5}}
 @media (max-width:860px){#cpage::before{background:linear-gradient(rgba(28,19,12,.46),rgba(28,19,12,.62)),var(--b3) center/cover}#contacts.contact{background-position:center,center 70%}}
+/* плавные переходы между секциями: края каждой секции растворяются в одном тёмном тоне */
+.hero{background:linear-gradient(rgba(31,22,16,0) 72%,#1f1610 100%),linear-gradient(90deg,rgba(38,24,14,.82) 0%,rgba(38,24,14,.55) 48%,rgba(38,24,14,.15) 100%),var(--b1) center 58%/cover}
+#catalog.pbg{background:linear-gradient(#1f1610 0,rgba(31,22,16,0) 160px,rgba(31,22,16,0) calc(100% - 160px),#1f1610 100%),linear-gradient(rgba(28,19,12,.40),rgba(28,19,12,.58)),var(--b4) center/cover}
+#video.band{background:linear-gradient(#1f1610 0,rgba(31,22,16,0) 160px,rgba(31,22,16,0) calc(100% - 160px),#1f1610 100%),linear-gradient(rgba(28,19,12,.40),rgba(28,19,12,.60)),var(--b3) center/cover}
+#contacts.contact{background:linear-gradient(#1f1610 0,rgba(31,22,16,0) 160px,rgba(31,22,16,0) calc(100% - 160px),#1f1610 100%),linear-gradient(rgba(28,19,12,.50),rgba(28,19,12,.68)),var(--b2) center/cover;border-top:0}
+footer{background:linear-gradient(#1f1610 0,rgba(31,22,16,0) 160px),linear-gradient(rgba(34,24,16,.80),rgba(34,24,16,.90)),var(--b1) center 55%/cover;border-top:0}
+@media (max-width:860px){#contacts.contact{background-position:center,center,center 70%}}
 </style>
 <style id="img-vars">:root{--p1:url(img/s1.jpg);--p2:url(img/s5.jpg);--p3:url(img/s3.jpg);--p4:url(img/s6.jpg);--p5:url(img/s3.jpg);--p6:url(img/s4.jpg);--p7:url(img/s2.jpg);--h1:url(img/p6.jpg);--b1:url(img/b1.jpg);--b2:url(img/b2.jpg);--b3:url(img/b3.jpg);--b4:url(img/b4.jpg);--h2:url(img/p7.jpg);--mos:url(img/mos.jpg)}</style>
 <link rel="preload" as="image" href="img/b1.jpg" fetchpriority="high">
