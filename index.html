@@ -360,7 +360,7 @@ em.mk::after{content:"";position:absolute;left:-.04em;right:-.06em;bottom:-.16em
 .qask #ok{grid-column:1/-1;margin:0}
 .qask #ok:empty{display:none}
 @media (max-width:860px){.qask{grid-template-columns:1fr}}
-.facade{position:relative;display:block;min-height:260px;height:100%;border-radius:16px;overflow:hidden;background:var(--p1) center/cover,var(--ph);text-decoration:none;color:#fff}
+.facade{position:relative;display:block;min-height:260px;height:100%;border-radius:16px;overflow:hidden;background:var(--p1) center 62%/cover,var(--ph);text-decoration:none;color:#fff}
 .facade::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(40,37,34,.05) 20%,rgba(40,37,34,.93))}
 .fcap{position:absolute;left:0;right:0;bottom:0;display:grid;gap:4px;padding:18px 20px;justify-items:start}
 .fcap small{color:#ffb980;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:12px}
@@ -493,30 +493,30 @@ em.mk::after{content:"";position:absolute;left:-.04em;right:-.06em;bottom:-.16em
 .pprice{color:var(--brand-d);font-size:17px}
 @media (max-width:420px){.co .two{grid-template-columns:1fr}}
 /* фоновые фото ниже первого экрана грузятся, когда до них почти долистали */
-.js .lzs:not(.lzin){--p1:none;--p2:none;--p3:none;--p4:none;--p5:none;--p6:none;--p7:none;--mos:none}
+.js .lzs:not(.lzin){--h1:none;--h2:none;--p1:none;--p2:none;--p3:none;--p4:none;--p5:none;--p6:none;--p7:none;--mos:none}
 .ibtn,.menu{min-height:44px}.menu{min-width:44px}.logo{min-height:44px}
 .gdots button{position:relative}.gdots button::after{content:"";position:absolute;inset:-18px -3px}
 .gdots button::before{content:"";position:absolute;inset:-14px -6px}
 
 /* светлый фон из фото магазина: секции сменяют друг друга при прокрутке */
 :root{color-scheme:light}
-.hero{background:linear-gradient(90deg,rgba(38,24,14,.82) 0%,rgba(38,24,14,.55) 48%,rgba(38,24,14,.12) 100%),var(--p1) center/cover}
+.hero{background:linear-gradient(90deg,rgba(38,24,14,.82) 0%,rgba(38,24,14,.55) 48%,rgba(38,24,14,.15) 100%),var(--p1) center 58%/cover}
 #catalog.pbg{background:linear-gradient(rgba(232,222,206,.66),rgba(232,222,206,.78)),var(--p6) center/cover}
 .band{background:linear-gradient(rgba(232,222,206,.68),rgba(232,222,206,.80)),var(--p3) center/cover;color:var(--ink)}
 .band .lead{color:var(--mute)}
 .contact{background:linear-gradient(rgba(236,227,213,.82),rgba(236,227,213,.90)),var(--p7) center/cover;border-top:4px solid var(--brand)}
-footer{background:linear-gradient(rgba(34,24,16,.80),rgba(34,24,16,.90)),var(--p1) center 30%/cover}
+footer{background:linear-gradient(rgba(34,24,16,.80),rgba(34,24,16,.90)),var(--p1) center 55%/cover}
 /* тёплые тёмные секции с яркими фото, светлые панели внутри */
 #catalog.pbg,#video.band,#contacts.contact{--ink:#fff7ec;--mute:#eadfce;--line:rgba(255,255,255,.2);--surface:#3a2f27;--bg:#2a211a;--ph:#4a3d33;--brand-d:#ff9a4d;color:var(--ink)}
-#catalog.pbg{background:linear-gradient(rgba(28,19,12,.52),rgba(28,19,12,.66)),var(--p6) center/cover}
-#video.band{background:linear-gradient(rgba(28,19,12,.50),rgba(28,19,12,.68)),var(--p3) center/cover}
-#contacts.contact{background:linear-gradient(rgba(28,19,12,.58),rgba(28,19,12,.74)),var(--p7) center/cover;border-top:4px solid var(--brand)}
+#catalog.pbg{background:linear-gradient(rgba(28,19,12,.40),rgba(28,19,12,.58)),var(--p6) center/cover}
+#video.band{background:linear-gradient(rgba(28,19,12,.40),rgba(28,19,12,.60)),var(--p3) center/cover}
+#contacts.contact{background:linear-gradient(rgba(28,19,12,.50),rgba(28,19,12,.68)),var(--p7) center/cover;border-top:4px solid var(--brand)}
 #catalog .mega,#catalog .qask,#catalog .found{--ink:#1d1a17;--mute:#5e564e;--line:#d8cbb8;--surface:#f6f0e5;--bg:#e6dccb;--ph:#e4d8c6;--brand-d:#c24e00;color:var(--ink)}
 #catalog .search input{background:#f6f0e5;color:#1d1a17}
 #catalog .lead,#video .lead,#video h2,#catalog h2,#contacts h2{text-shadow:0 1px 12px rgba(20,12,6,.55)}
 footer{border-top:4px solid var(--brand)}
 #cpage{position:relative;isolation:isolate;background:none}
-#cpage::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(rgba(28,19,12,.56),rgba(28,19,12,.70)),var(--p6) center/cover;transform:translateZ(0)}
+#cpage::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(rgba(28,19,12,.46),rgba(28,19,12,.62)),var(--p6) center/cover;transform:translateZ(0)}
 body:not(.cpg) #cpage::before{display:none}
 #cpbody h3>a,#cpbody>h3,#cpbody .gh,#cpbody .gh a{color:#fff7ec;text-shadow:0 1px 10px rgba(20,12,6,.6)}
 #cpbody .more p{color:#fff7ec;text-shadow:0 1px 10px rgba(20,12,6,.6)}
@@ -531,9 +531,12 @@ nav.crumbs a::before,nav.crumbs a::after{display:none}
 nav.crumbs>span{flex:none}
 nav.crumbs{opacity:1;visibility:visible;pointer-events:auto;transform:none;box-shadow:none;left:auto;right:auto;top:auto;border-radius:0;transition:none}
 #cpbody .crumbs a{text-decoration-color:rgba(255,247,236,.5)}
+.gs{aspect-ratio:3/4}
+@media (min-width:861px){.gs{aspect-ratio:4/5}}
+@media (max-width:860px){#cpage::before{background:linear-gradient(rgba(28,19,12,.46),rgba(28,19,12,.62)),var(--p3) center/cover}#contacts.contact{background-position:center,center 70%}}
 </style>
-<style id="img-vars">:root{--p1:url(img/p1.jpg);--p2:url(img/p2.jpg);--p3:url(img/p3.jpg);--p4:url(img/p4.jpg);--p5:url(img/p5.jpg);--p6:url(img/p6.jpg);--p7:url(img/p7.jpg);--mos:url(img/mos.jpg)}</style>
-<link rel="preload" as="image" href="img/p1.jpg" fetchpriority="high">
+<style id="img-vars">:root{--p1:url(img/s1.jpg);--p2:url(img/s5.jpg);--p3:url(img/s3.jpg);--p4:url(img/s6.jpg);--p5:url(img/s3.jpg);--p6:url(img/s4.jpg);--p7:url(img/s2.jpg);--h1:url(img/p6.jpg);--h2:url(img/p7.jpg);--mos:url(img/mos.jpg)}</style>
+<link rel="preload" as="image" href="img/s1.jpg" fetchpriority="high">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="lg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#fe6101"/><path fill="#fff" d="M36.95 23.54L31.81 23.52L31.64 23.56L31.56 23.66L31.54 34.89L31.56 35.68L31.60 35.78L31.69 35.78L31.89 35.64L37.09 31.10L37.05 30.73L37.05 23.64ZM20.87 46.41L20.81 46.78L20.83 51.11L20.97 51.18L25.49 51.20L25.65 51.36L25.65 73.97L25.73 74.13L25.83 74.17L30.47 74.17L30.59 74.01L34.38 58.98L34.34 58.69L33.93 58.14L33.55 57.42L33.39 56.81L33.29 56.16L33.29 55.75L33.41 54.82L33.75 53.95L34.34 53.10L35.29 52.21L35.70 52.03L36.10 51.95L36.33 51.97L36.69 52.15L36.95 52.55L36.97 53.02L36.53 54.72L36.61 54.98L36.77 55.13L37.14 55.29L38.43 55.61L38.67 55.61L38.96 55.39L39.04 55.23L39.40 53.75L39.51 53.46L39.75 53.20L40.05 53.04L40.42 53.02L40.68 53.12L40.92 53.34L41.19 53.71L41.51 54.38L41.75 55.31L41.77 56.34L41.69 56.87L41.49 57.48L41.17 58.12L40.90 58.51L40.34 59.10L39.69 59.58L38.92 59.93L38.76 60.11L35.98 71.25L35.82 71.74L35.29 73.95L35.29 74.11L35.37 74.17L40.60 74.19L40.72 74.17L40.84 74.07L41.59 71.23L42.10 68.96L42.79 66.41L43.48 63.53L44.02 61.55L47.61 47.24L47.59 47.02L47.47 46.88L46.90 46.58L46.03 46.33L45.24 46.25L44.41 46.37L43.60 46.70L42.87 47.08L42.63 47.14L42.42 47.12L42.24 47.04L42.10 46.88L42.06 46.76L42.10 46.23L42.32 45.70L42.65 45.16L42.91 44.87L43.70 44.14L44.29 43.74L44.81 43.48L45.71 43.13L46.13 43.05L46.82 43.01L48.30 43.13L48.85 43.13L49.33 42.93L49.72 42.85L50.61 42.89L51.97 43.19L52.47 43.38L52.86 43.68L53.32 44.12L53.57 44.23L53.75 44.23L53.87 44.17L54.05 43.94L54.27 43.78L54.64 43.72L57.39 44.31L57.86 44.51L58.10 44.69L58.39 45.14L58.43 45.56L57.39 48.85L57.21 49.15L56.77 49.51L56.30 49.61L55.96 49.59L53.50 49.11L53.16 49.01L52.96 48.85L52.86 48.64L52.84 48.24L52.73 48.10L52.41 48.03L52.19 48.24L50.89 53.44L50.83 53.83L50.73 54.07L48.80 61.89L48.60 62.50L48.52 62.97L48.26 63.90L48.18 64.47L47.51 67.04L47.47 67.34L47.31 67.81L47.14 68.74L46.90 69.35L45.83 73.54L45.75 74.01L45.79 74.13L45.89 74.17L56.75 74.17L56.89 74.09L56.99 73.85L58.04 70.20L58.16 69.65L58.43 68.84L58.53 68.76L58.71 68.76L59.54 69.02L59.87 69.04L59.95 68.98L60.19 68.33L60.64 66.59L60.82 66.31L60.94 66.27L63.05 66.31L68.29 66.51L69.29 66.51L69.45 66.39L70.16 63.96L70.14 63.80L69.94 63.68L69.25 63.49L69.12 63.49L68.96 63.67L68.88 64.02L68.60 64.47L68.25 64.83L68.03 64.97L67.61 65.09L67.06 65.09L54.05 61.41L53.81 61.30L53.30 60.82L53.20 60.66L53.02 60.03L53.04 59.52L53.69 57.15L53.97 56.48L54.56 55.92L55.17 55.75L55.61 55.75L56.60 55.98L57.13 56.18L57.48 56.24L59.16 56.75L59.72 56.87L60.64 57.17L62.88 57.76L63.63 58.02L64.14 58.12L64.44 58.23L68.64 59.40L69.23 59.83L69.63 60.53L69.67 61.14L69.43 62.01L69.43 62.30L69.67 62.44L71.31 62.89L71.52 63.09L71.52 63.23L70.36 67.34L70.26 67.56L70.14 67.65L66.80 67.59L61.77 67.42L61.61 67.50L61.14 68.96L61.10 69.35L61.20 69.47L62.32 69.79L62.44 69.92L62.44 70.06L61.39 73.72L61.35 74.05L61.41 74.13L61.57 74.17L73.97 74.17L74.09 74.09L74.13 73.99L74.13 51.38L74.17 51.28L74.29 51.20L78.71 51.20L78.91 51.13L78.95 51.03L78.97 46.72L78.93 46.43L78.18 45.70L69.27 38.03L68.29 37.12L66.00 35.19L65.64 34.83L63.78 33.29L63.39 32.90L50.00 21.33L49.82 21.29L49.61 21.43L41.39 28.59L40.09 29.68L39.44 30.29L34.00 34.95L31.95 36.79L29.70 38.68L27.33 40.80L21.11 46.15Z"/></symbol></svg>
@@ -568,7 +571,7 @@ nav.crumbs{opacity:1;visibility:visible;pointer-events:auto;transform:none;box-s
 
 <section id="video" class="band lzs"><div class="wrap">
 <h2>Заходите, всё <em class="mk">покажем</em></h2>
-<div class="gal" role="region" aria-roledescription="карусель" aria-label="Фото магазина" tabindex="0"><div class="gview"><div class="gpage on" role="group" aria-label="Фото, часть 1 из 3"><figure class="gs" style="--g:var(--p6);--d:0.00s"><figcaption>Торговый зал</figcaption></figure><figure class="gs" style="--g:var(--p7);--d:0.12s"><figcaption>Инструменты</figcaption></figure><figure class="gs" style="--g:var(--p1);--d:0.24s"><figcaption>Наш магазин</figcaption></figure></div><div class="gpage" role="group" aria-label="Фото, часть 2 из 3"><figure class="gs" style="--g:var(--p2);--d:0.00s"><figcaption>Обогреватели</figcaption></figure><figure class="gs" style="--g:var(--p3);--d:0.12s"><figcaption>Конвекторы</figcaption></figure><figure class="gs" style="--g:var(--p5);--d:0.24s"><figcaption>Освещение</figcaption></figure></div><div class="gpage" role="group" aria-label="Фото, часть 3 из 3"><figure class="gs" style="--g:var(--p4);--d:0.00s"><figcaption>Светильники</figcaption></figure><figure class="gs" style="--g:var(--p6);--d:0.12s"><figcaption>Торговый зал</figcaption></figure><figure class="gs" style="--g:var(--p7);--d:0.24s"><figcaption>Инструменты</figcaption></figure></div></div><button class="garr gprev" type="button" aria-label="Предыдущие фото">‹</button><button class="garr gnext" type="button" aria-label="Следующие фото">›</button><div class="gdots" role="tablist" aria-label="Выбор фото"></div></div></div></div></section>
+<div class="gal" role="region" aria-roledescription="карусель" aria-label="Фото магазина" tabindex="0"><div class="gview"><div class="gpage on" role="group" aria-label="Фото, часть 1 из 3"><figure class="gs" style="--g:var(--p1);--d:0.00s"><figcaption>Наш магазин</figcaption></figure><figure class="gs" style="--g:var(--p2);--d:0.12s"><figcaption>Фотозона «30 лет»</figcaption></figure><figure class="gs" style="--g:var(--p4);--d:0.24s"><figcaption>Новогодние ёлки</figcaption></figure></div><div class="gpage" role="group" aria-label="Фото, часть 2 из 3"><figure class="gs" style="--g:var(--p7);--d:0.00s"><figcaption>Вход с улицы Ломоносова</figcaption></figure><figure class="gs" style="--g:var(--p3);--d:0.12s"><figcaption>Цветы и кашпо</figcaption></figure><figure class="gs" style="--g:var(--p6);--d:0.24s"><figcaption>Кашпо и декор</figcaption></figure></div><div class="gpage" role="group" aria-label="Фото, часть 3 из 3"><figure class="gs" style="--g:var(--h1);--d:0.00s"><figcaption>Торговый зал</figcaption></figure><figure class="gs" style="--g:var(--h2);--d:0.12s"><figcaption>Инструменты</figcaption></figure><figure class="gs" style="--g:var(--p5);--d:0.24s"><figcaption>Лестница на второй этаж</figcaption></figure></div></div><button class="garr gprev" type="button" aria-label="Предыдущие фото">‹</button><button class="garr gnext" type="button" aria-label="Следующие фото">›</button><div class="gdots" role="tablist" aria-label="Выбор фото"></div></div></div></div></section>
 
 <section id="contacts" class="contact lzs"><div class="wrap cols">
 <div class="cinfo"><h2>Контакты</h2>

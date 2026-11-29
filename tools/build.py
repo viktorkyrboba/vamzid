@@ -39,7 +39,7 @@ def inline_hashes(html):
     return " ".join(out)
 
 def page(site):
-    html = SRC.replace("__SITE__", site).replace("<!--PRELOAD-->", '<link rel="preload" as="image" href="img/p1.jpg" fetchpriority="high">')
+    html = SRC.replace("__SITE__", site).replace("<!--PRELOAD-->", '<link rel="preload" as="image" href="img/s1.jpg" fetchpriority="high">')
     return html.replace("<!--CSP-->", csp(inline_hashes(html)))
 
 def build_gh():
